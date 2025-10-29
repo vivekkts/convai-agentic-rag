@@ -1,0 +1,7 @@
+"Ledger :","","1-Apr-24 to 16-Feb-25",
+"Details of:","Pending Bills",
+
+"Date","Ref. No.","Opening","Pending","Post-Dated","Final","Due on","Overdue",
+"","","Amount","Amount","Amount","Balance","","by days",
+,"",,,,,,"",
+,"",,,,,"","",

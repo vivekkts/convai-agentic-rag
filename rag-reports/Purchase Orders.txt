@@ -1,0 +1,12 @@
+"Date","Order","Name of Item","Balance","Rate","Discount","Value","Due on","OverDue",
+"","Number","","Quantity","","","","","",
+"Purchase Orders Outstanding:",
+1-May-24,"4","LG Fridge",1.00 pcs,7800.00,,-7800.00,15-May-24,"( 277 days)",
+1-May-24,"4","Panasonic Fridge",1.00 pcs,9083.70,,-9083.70,15-May-24,"( 277 days)",
+2-May-24,"3","Bluetoot Speaker",2.00 pcs,13000.00,,-26000.00,13-May-24,"( 279 days)",
+2-May-24,"3","Canon Camera",1.00 pcs,21300.00,,-21300.00,13-May-24,"( 279 days)",
+"",5.00 pcs,"",,-64183.70,,"",
+"Goods received but Orders not Sent :",
+1-May-24,"4","Samsung AC",-8.00 pcs,18854.71,,150837.68,15-May-24,"( 277 days)",
+"",-8.00 pcs,"",,150837.68,,"",
+

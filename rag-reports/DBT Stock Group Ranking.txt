@@ -1,0 +1,8 @@
+"for  (Stock Item-wise)",
+"Closing Balance",
+"Particulars","Value",
+"ULTRA HEALTH-11 (6-10)",-817118.87,
+"Aerobok-503 (11-13)Blk",-611907.40,
+"Aerobok-503 (1-3)Blk",-586893.67,
+"Aerobok -501 (11-13) Wht",-518996.73,
+"Aqualite Al-159(6-9)Blk",-444096.00,

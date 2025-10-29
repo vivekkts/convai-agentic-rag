@@ -1,0 +1,5 @@
+"Particulars","Pending Amount",
+"Receivables",-39568476.88,
+"Overdue Receivables",-39548476.88,
+"Payables",107617171.89,
+"Overdue Payables",107617171.89,

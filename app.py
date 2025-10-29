@@ -6,7 +6,7 @@ from typing import List, Optional
 # --- Pydantic and Core LangChain/LangGraph Libraries ---
 from pydantic import BaseModel
 from langchain.docstore.document import Document
-from langchain_community.document_loaders import TextLoader
+from langchain_community.document_loaders import TextLoader, PDFPlumberLoader
 from langchain_community.vectorstores import FAISS
 from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
 from langchain_core.prompts import ChatPromptTemplate
@@ -22,8 +22,8 @@ load_dotenv()
 
 # --- App Configuration & Title ---
 st.set_page_config(page_title="TallyPrime RAG Agent", page_icon="📊")
-st.title("TallyPrime RAG Agent")
-st.write("Ask me anything about your TallyPrime reports. I can analyze data from Bills, Balance Sheets, Cash Flow, and more.")
+st.title("Tally Chat Agent")
+st.write("Ask me anything about your TallyPrime data. I can analyze data from Bills, Balance Sheets, Cash Flow, and more.")
 
 # --- Caching for expensive operations ---
 @st.cache_resource
@@ -45,7 +45,7 @@ def initialize_vector_store():
     all_docs = []
     for file_path in report_files:
         try:
-            loader = TextLoader(file_path=file_path, encoding="utf-16")
+            loader = TextLoader(file_path=file_path, encoding="utf-8")
             docs = loader.load()
             all_docs.extend(docs)
         except Exception as e:

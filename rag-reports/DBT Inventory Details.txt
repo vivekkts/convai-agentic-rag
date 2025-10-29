@@ -1,0 +1,5 @@
+"for  Primary",
+"Particulars","Quantity","Value",
+"Closing Stock",-37068684.19,
+"Outwards",177880380.39,
+"Inwards",-177420413.65,

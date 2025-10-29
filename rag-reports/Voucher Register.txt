@@ -1,0 +1,4 @@
+"Day Book","1-Apr-24 to 16-Feb-25",
+"",
+"Date","Particulars","Party Address","Voucher Type","Voucher No.","Voucher Ref. No.","GSTIN/UIN","TIN/Sales Tax No.","Service Tax No.","Excise Registration No.","PAN No.","CST No.","Narration","Shipping No.","Shipping Date","Port Code","Quantity","Alt. Units","Value","Gross Total","Ledger",
+,"Grand Total","","","","","","","","","","","","",,"",,,,,,

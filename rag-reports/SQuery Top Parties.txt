@@ -1,0 +1,9 @@
+"For Stock Item :","( Based on Value )","1-Apr-24 to 16-Feb-25",
+"Purchase",
+"Particulars","Quantity","Value",
+"Sales",
+"Particulars","Quantity","Value",
+
+
+
+
